@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Internal Invoices",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "H_HWjZCCHEepsQS-OQRUuA",
+  "Reference": "-vHmAPCJwUi0ICPsSirpog/H_HWjZCCHEepsQS-OQRUuA",
+  "ParentRef": "-vHmAPCJwUi0ICPsSirpog/rVXEpAtDB0e5tRZJgXEIqQ",
+  "Created": "2026-06-16T03:51:10.7461221Z",
+  "Updated": "2026-06-16T03:51:10.7461221Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Checks",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "lEemSkXex0idkeezh3qD9w",
+  "Reference": "-vHmAPCJwUi0ICPsSirpog/lEemSkXex0idkeezh3qD9w",
+  "ParentRef": "-vHmAPCJwUi0ICPsSirpog/rVXEpAtDB0e5tRZJgXEIqQ",
+  "Created": "2026-06-16T03:51:10.5700452Z",
+  "Updated": "2026-06-16T03:51:10.5700452Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Accounts",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "R3bEq75vFUCmyqe3zmLBHw",
+  "Reference": "-vHmAPCJwUi0ICPsSirpog/R3bEq75vFUCmyqe3zmLBHw",
+  "ParentRef": "-vHmAPCJwUi0ICPsSirpog/rVXEpAtDB0e5tRZJgXEIqQ",
+  "Created": "2026-06-16T03:51:10.530929Z",
+  "Updated": "2026-06-16T03:51:10.530929Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

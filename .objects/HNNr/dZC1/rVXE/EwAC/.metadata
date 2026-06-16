@@ -1,0 +1,13 @@
+﻿{
+  "Name": "User options",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "EwAC-wlC8k-aZiH7VMexZQ",
+  "Reference": "-vHmAPCJwUi0ICPsSirpog/EwAC-wlC8k-aZiH7VMexZQ",
+  "ParentRef": "-vHmAPCJwUi0ICPsSirpog/rVXEpAtDB0e5tRZJgXEIqQ",
+  "Created": "2026-06-16T03:51:10.4499403Z",
+  "Updated": "2026-06-16T03:51:10.4499403Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

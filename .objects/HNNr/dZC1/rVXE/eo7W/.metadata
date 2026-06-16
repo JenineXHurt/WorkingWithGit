@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Invoices",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "eo7WiLDkbU2unx1txv8FZQ",
+  "Reference": "-vHmAPCJwUi0ICPsSirpog/eo7WiLDkbU2unx1txv8FZQ",
+  "ParentRef": "-vHmAPCJwUi0ICPsSirpog/rVXEpAtDB0e5tRZJgXEIqQ",
+  "Created": "2026-06-16T03:51:10.702417Z",
+  "Updated": "2026-06-16T03:51:10.702417Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

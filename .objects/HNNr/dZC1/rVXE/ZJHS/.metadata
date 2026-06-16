@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Bank",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "ZJHSPJeOxUyRzpcDTkNLvw",
+  "Reference": "-vHmAPCJwUi0ICPsSirpog/ZJHSPJeOxUyRzpcDTkNLvw",
+  "ParentRef": "-vHmAPCJwUi0ICPsSirpog/rVXEpAtDB0e5tRZJgXEIqQ",
+  "Created": "2026-06-16T03:51:10.9441978Z",
+  "Updated": "2026-06-16T03:51:10.9441978Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

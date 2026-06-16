@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Email",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "cwSB_f2nL0mAgc2c79hyVg",
+  "Reference": "-vHmAPCJwUi0ICPsSirpog/cwSB_f2nL0mAgc2c79hyVg",
+  "ParentRef": "-vHmAPCJwUi0ICPsSirpog/n_eQBCgFQES9U1kjtyW1uA",
+  "Created": "2026-06-16T03:51:10.2804314Z",
+  "Updated": "2026-06-16T03:51:10.2804314Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

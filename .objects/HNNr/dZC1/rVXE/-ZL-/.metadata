@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Customer Service",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "-ZL-yBUrkUuGNcDjVXx2BQ",
+  "Reference": "-vHmAPCJwUi0ICPsSirpog/-ZL-yBUrkUuGNcDjVXx2BQ",
+  "ParentRef": "-vHmAPCJwUi0ICPsSirpog/rVXEpAtDB0e5tRZJgXEIqQ",
+  "Created": "2026-06-16T03:51:10.9916714Z",
+  "Updated": "2026-06-16T03:51:10.9916714Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

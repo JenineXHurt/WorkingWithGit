@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Vendors",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "qj9-FToFUEKVDhFWU0R_UQ",
+  "Reference": "-vHmAPCJwUi0ICPsSirpog/qj9-FToFUEKVDhFWU0R_UQ",
+  "ParentRef": "-vHmAPCJwUi0ICPsSirpog/rVXEpAtDB0e5tRZJgXEIqQ",
+  "Created": "2026-06-16T03:51:10.608036Z",
+  "Updated": "2026-06-16T03:51:10.608036Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

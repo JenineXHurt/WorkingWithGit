@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Edge: ACME System 1 - Employees",
+  "Type": "Screen",
+  "Id": "n1oFMV4b_UiwR34WEyobMg",
+  "Reference": "-vHmAPCJwUi0ICPsSirpog/n1oFMV4b_UiwR34WEyobMg",
+  "ParentRef": "-vHmAPCJwUi0ICPsSirpog/dZC1IxVq1kGVJ9hG1rEwsg",
+  "Created": "2026-06-16T03:51:11.0334509Z",
+  "Updated": "2026-06-16T03:51:11.0334509Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

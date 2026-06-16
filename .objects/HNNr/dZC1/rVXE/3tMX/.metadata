@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Health Care",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "3tMXaGsrNE6ow4ojI48wGw",
+  "Reference": "-vHmAPCJwUi0ICPsSirpog/3tMXaGsrNE6ow4ojI48wGw",
+  "ParentRef": "-vHmAPCJwUi0ICPsSirpog/rVXEpAtDB0e5tRZJgXEIqQ",
+  "Created": "2026-06-16T03:51:10.8700111Z",
+  "Updated": "2026-06-16T03:51:10.8700111Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
